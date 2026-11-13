@@ -40,22 +40,22 @@ const items = [
 
 ### Props
 
-| Prop | Type | Default | Description |
-| --- | --- | --- | --- |
-| `items?` | `ListItem[]` | `—` | List items. |
-| `bordered?` | `boolean` | `true` | Whether to show dividers. |
-| `size?` | `'sm' | 'md'` | `'md'` | Size. |
+| Prop        | Type         | Default | Description               |
+| ----------- | ------------ | ------- | ------------------------- |
+| `items?`    | `ListItem[]` | `—`     | List items.               |
+| `bordered?` | `boolean`    | `true`  | Whether to show dividers. |
+| `size?`     | `'sm'        | 'md'`   | `'md'`                    | Size. |
 
 ### Events
 
-| Event | Payload | Description |
-| --- | --- | --- |
+| Event    | Payload         | Description                      |
+| -------- | --------------- | -------------------------------- |
 | `select` | `[key: string]` | Emitted when an item is clicked. |
 
 ### Slots
 
-| Slot | Description |
-| --- | --- |
+| Slot   | Description            |
+| ------ | ---------------------- |
 | `item` | Custom item rendering. |
 
 ## Examples

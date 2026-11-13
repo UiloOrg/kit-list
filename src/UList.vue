@@ -50,7 +50,7 @@ const select = (item: ListItem): void => {
   cursor: pointer;
 }
 
-.u-list.is-bordered .u-list__item + .u-list__item {
+:where(.u-list.is-bordered) .u-list__item + .u-list__item {
   border-top: 1px solid var(--uilo-color-border-default);
 }
 
