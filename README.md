@@ -6,17 +6,12 @@
 
 - 分类：数据展示
 - 起始版本：0.1.0
+- 仓库：[UiloOrg/kit-list](https://github.com/UiloOrg/kit-list)
 
 ## 安装
 
 ```bash
 pnpm add @uilo/kit-list
-```
-
-按需引入样式：
-
-```ts
-import '@uilo/kit-list/style.css';
 ```
 
 ## 使用
@@ -36,6 +31,10 @@ const items = [
 </template>
 ```
 
+## 示例
+
+- `BasicDemo.vue`：基础用法
+
 ## API
 
 ### 属性
@@ -48,16 +47,16 @@ const items = [
 
 ### 事件
 
-| 事件     | 参数            | 说明         |
-| -------- | --------------- | ------------ |
-| `select` | `[key: string]` | 点击列表项。 |
+| 事件     | 参数                                  | 说明                       |
+| -------- | ------------------------------------- | -------------------------- |
+| `select` | `[key: string]`                       | 点击列表项。               |
+| `click`  | `[item: ListItem, event: MouseEvent]` | 点击列表项（含原始事件）。 |
 
 ### 插槽
 
-| 插槽   | 说明           |
-| ------ | -------------- |
-| `item` | 自定义项渲染。 |
-
-## 示例
-
-- `BasicDemo.vue`：基础用法
+| 插槽     | 说明           |
+| -------- | -------------- |
+| `item`   | 自定义项渲染。 |
+| `prefix` | 前缀区域。     |
+| `suffix` | 后缀区域。     |
+| `value`  | 右侧值区域。   |

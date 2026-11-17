@@ -11,10 +11,13 @@ const emit = defineEmits<Emits>();
 const size = useComponentSize(props, ['sm', 'md']);
 defineSlots<Slots>();
 
-const select = (item: ListItem): void => {
+const select = (item: ListItem, event: MouseEvent): void => {
   if (item.disabled) return;
+  emit('click', item, event);
   emit('select', item.key);
 };
+
+const title = (item: ListItem): string | undefined => item.title ?? item.label;
 </script>
 
 <template>
@@ -24,11 +27,28 @@ const select = (item: ListItem): void => {
       :key="item.key"
       class="u-list__item"
       :class="{ 'is-disabled': item.disabled }"
-      @click="select(item)"
+      @click="select(item, $event)"
     >
       <slot name="item" :item="item" :index="index">
-        <span class="u-list__label">{{ item.label }}</span>
-        <span v-if="item.description" class="u-list__description">{{ item.description }}</span>
+        <slot name="prefix" :item="item" :index="index" />
+        <span v-if="item.icon" class="u-list__icon">{{ item.icon }}</span>
+        <span class="u-list__content">
+          <span class="u-list__label">{{ title(item) }}</span>
+          <span v-if="item.description" class="u-list__description">{{ item.description }}</span>
+        </span>
+        <slot name="value" :item="item" :index="index">
+          <span v-if="item.value" class="u-list__value">{{ item.value }}</span>
+        </slot>
+        <span v-if="item.extra" class="u-list__extra">{{ item.extra }}</span>
+        <a
+          v-if="item.href"
+          class="u-list__link"
+          :href="item.href"
+          :aria-label="title(item)"
+          @click.stop
+        />
+        <span v-if="item.arrow" class="u-list__arrow" aria-hidden="true">›</span>
+        <slot name="suffix" :item="item" :index="index" />
       </slot>
     </li>
   </ul>
@@ -42,9 +62,10 @@ const select = (item: ListItem): void => {
 }
 
 .u-list__item {
+  position: relative;
   display: flex;
-  flex-direction: column;
-  gap: var(--uilo-space-1);
+  gap: var(--uilo-space-2);
+  align-items: center;
   padding: var(--uilo-space-3);
   color: var(--uilo-color-text-primary);
   cursor: pointer;
@@ -70,5 +91,30 @@ const select = (item: ListItem): void => {
 .u-list__description {
   color: var(--uilo-color-text-secondary);
   font-size: var(--uilo-font-size-12);
+}
+
+.u-list__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--uilo-space-1);
+  min-width: 0;
+}
+
+.u-list__icon,
+.u-list__arrow {
+  flex-shrink: 0;
+  color: var(--uilo-color-text-muted);
+}
+
+.u-list__value,
+.u-list__extra {
+  color: var(--uilo-color-text-secondary);
+  font-size: var(--uilo-font-size-12);
+}
+
+.u-list__link {
+  position: absolute;
+  inset: 0;
 }
 </style>

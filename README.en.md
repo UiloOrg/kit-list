@@ -6,17 +6,12 @@ Vertically arranged content list.
 
 - Category：Data Display
 - Since：0.1.0
+- Repository：[UiloOrg/kit-list](https://github.com/UiloOrg/kit-list)
 
 ## Install
 
 ```bash
 pnpm add @uilo/kit-list
-```
-
-Import styles：
-
-```ts
-import '@uilo/kit-list/style.css';
 ```
 
 ## Usage
@@ -36,6 +31,10 @@ const items = [
 </template>
 ```
 
+## Examples
+
+- `BasicDemo.en-US.vue`: Basic usage
+
 ## API
 
 ### Props
@@ -48,16 +47,16 @@ const items = [
 
 ### Events
 
-| Event    | Payload         | Description                      |
-| -------- | --------------- | -------------------------------- |
-| `select` | `[key: string]` | Emitted when an item is clicked. |
+| Event    | Payload                               | Description                      |
+| -------- | ------------------------------------- | -------------------------------- |
+| `select` | `[key: string]`                       | Emitted when an item is clicked. |
+| `click`  | `[item: ListItem, event: MouseEvent]` | —                                |
 
 ### Slots
 
-| Slot   | Description            |
-| ------ | ---------------------- |
-| `item` | Custom item rendering. |
-
-## Examples
-
-- `BasicDemo.en-US.vue`: Basic usage
+| Slot     | Description            |
+| -------- | ---------------------- |
+| `item`   | Custom item rendering. |
+| `prefix` | —                      |
+| `suffix` | —                      |
+| `value`  | —                      |
