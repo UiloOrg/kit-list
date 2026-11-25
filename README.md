@@ -1,30 +1,30 @@
-# UList 列表
+# UList List
 
-简体中文 | [English](https://github.com/UiloOrg/kit-list/blob/main/README.en.md)
+English | [简体中文](https://github.com/UiloOrg/kit-list/blob/main/README.zh-CN.md)
 
-> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
-纵向排列的内容列表。
+Vertically arranged content list.
 
-- 分类：数据展示
-- 起始版本：0.1.0
-- 仓库：[UiloOrg/kit-list](https://github.com/UiloOrg/kit-list)
+- Category：Data Display
+- Since：0.1.0
+- Repository：[UiloOrg/kit-list](https://github.com/UiloOrg/kit-list)
 
-## 安装
+## Install
 
 ```bash
 pnpm add @uilo/kit-list
 ```
 
-## 使用
+## Usage
 
 ```vue
 <script setup lang="ts">
 import { UList } from '@uilo/kit-list';
 
 const items = [
-  { key: 'a', label: '第一项', description: '说明文字' },
-  { key: 'b', label: '第二项' },
+  { key: 'a', label: 'First', description: 'Description' },
+  { key: 'b', label: 'Second' },
 ];
 </script>
 
@@ -33,43 +33,43 @@ const items = [
 </template>
 ```
 
-## 示例
+## Examples
 
-- `BasicDemo.vue`：基础用法
+- `BasicDemo.en-US.vue`: Basic usage
 
 ## API
 
-### 属性
+### Props
 
-| 属性        | 类型           | 默认值 | 说明             |
-| ----------- | -------------- | ------ | ---------------- |
-| `items?`    | `ListItem[]`   | `—`    | 列表项。         |
-| `bordered?` | `boolean`      | `true` | 是否显示分隔线。 |
-| `size?`     | `'sm' \| 'md'` | `'md'` | 尺寸。           |
+| Prop        | Type           | Default | Description               |
+| ----------- | -------------- | ------- | ------------------------- |
+| `items?`    | `ListItem[]`   | `—`     | List items.               |
+| `bordered?` | `boolean`      | `true`  | Whether to show dividers. |
+| `size?`     | `'sm' \| 'md'` | `'md'`  | Size.                     |
 
-### 事件
+### Events
 
-| 事件     | 参数                                  | 说明                       |
-| -------- | ------------------------------------- | -------------------------- |
-| `select` | `[key: string]`                       | 点击列表项。               |
-| `click`  | `[item: ListItem, event: MouseEvent]` | 点击列表项（含原始事件）。 |
+| Event    | Payload                               | Description                      |
+| -------- | ------------------------------------- | -------------------------------- |
+| `select` | `[key: string]`                       | Emitted when an item is clicked. |
+| `click`  | `[item: ListItem, event: MouseEvent]` | —                                |
 
-### 插槽
+### Slots
 
-| 插槽     | 参数                                | 说明           |
-| -------- | ----------------------------------- | -------------- |
-| `item`   | `item: ListItem`<br>`index: number` | 自定义项渲染。 |
-| `prefix` | `item: ListItem`<br>`index: number` | 前缀区域。     |
-| `suffix` | `item: ListItem`<br>`index: number` | 后缀区域。     |
-| `value`  | `item: ListItem`<br>`index: number` | 右侧值区域。   |
+| Slot     | Payload                             | Description            |
+| -------- | ----------------------------------- | ---------------------- |
+| `item`   | `item: ListItem`<br>`index: number` | Custom item rendering. |
+| `prefix` | `item: ListItem`<br>`index: number` | —                      |
+| `suffix` | `item: ListItem`<br>`index: number` | —                      |
+| `value`  | `item: ListItem`<br>`index: number` | —                      |
 
-### 类型定义
+### Type definitions
 
 #### `ListItem`
 
 列表项。
 
-| 字段           | 类型      | 默认值  | 说明                             |
+| Field          | Type      | Default | Description                      |
 | -------------- | --------- | ------- | -------------------------------- |
 | `key`          | `string`  | `—`     | 唯一键。                         |
 | `title?`       | `string`  | `—`     | 主标题；未传时回退 label。       |
