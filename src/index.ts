@@ -4,4 +4,4 @@ export type {
   Emits as ListEmits,
   Slots as ListSlots,
   ListItem,
-} from './list.types';
+} from './UList.vue';
