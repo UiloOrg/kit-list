@@ -9,6 +9,7 @@
 - 分类：数据展示
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-list](https://github.com/UiloOrg/kit-list)
+- 文档：[uilo.dev/zh-CN/components/list](https://uilo.dev/zh-CN/components/list)
 
 ## 安装
 
@@ -17,6 +18,12 @@ pnpm add @uilo/kit-list
 ```
 
 ## 使用
+
+```ts
+import { UList } from '@uilo/kit-list';
+```
+
+## 示例
 
 ```vue
 <script setup lang="ts">
@@ -32,10 +39,6 @@ const items = [
   <UList :items="items" />
 </template>
 ```
-
-## 示例
-
-- `BasicDemo.vue`：基础用法
 
 ## API
 

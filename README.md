@@ -9,6 +9,7 @@ Vertically arranged content list.
 - Category：Data Display
 - Since：0.1.0
 - Repository：[UiloOrg/kit-list](https://github.com/UiloOrg/kit-list)
+- Documentation：[uilo.dev/components/list](https://uilo.dev/components/list)
 
 ## Install
 
@@ -17,6 +18,12 @@ pnpm add @uilo/kit-list
 ```
 
 ## Usage
+
+```ts
+import { UList } from '@uilo/kit-list';
+```
+
+## Examples
 
 ```vue
 <script setup lang="ts">
@@ -32,10 +39,6 @@ const items = [
   <UList :items="items" />
 </template>
 ```
-
-## Examples
-
-- `BasicDemo.en-US.vue`: Basic usage
 
 ## API
 
@@ -67,17 +70,17 @@ const items = [
 
 #### `ListItem`
 
-列表项。
+List item.
 
-| Field          | Type      | Default | Description                      |
-| -------------- | --------- | ------- | -------------------------------- |
-| `key`          | `string`  | `—`     | 唯一键。                         |
-| `title?`       | `string`  | `—`     | 主标题；未传时回退 label。       |
-| `label?`       | `string`  | `—`     | 主文本（兼容旧用法）。           |
-| `value?`       | `string`  | `—`     | 右侧值。                         |
-| `icon?`        | `string`  | `—`     | 左侧图标文本。                   |
-| `arrow?`       | `boolean` | `—`     | 是否显示右侧箭头。               |
-| `href?`        | `string`  | `—`     | 链接地址；提供时整项可键盘激活。 |
-| `description?` | `string`  | `—`     | 说明文本。                       |
-| `extra?`       | `string`  | `—`     | 附加信息。                       |
-| `disabled?`    | `boolean` | `false` | 是否禁用。                       |
+| Field          | Type      | Default | Description                                                     |
+| -------------- | --------- | ------- | --------------------------------------------------------------- |
+| `key`          | `string`  | `—`     | Unique key.                                                     |
+| `title?`       | `string`  | `—`     | Primary title; falls back to `label`.                           |
+| `label?`       | `string`  | `—`     | Primary text (legacy).                                          |
+| `value?`       | `string`  | `—`     | Right-side value.                                               |
+| `icon?`        | `string`  | `—`     | Left icon text.                                                 |
+| `arrow?`       | `boolean` | `—`     | Whether to show the right arrow.                                |
+| `href?`        | `string`  | `—`     | Link URL; the whole item is keyboard-activatable when provided. |
+| `description?` | `string`  | `—`     | Description text.                                               |
+| `extra?`       | `string`  | `—`     | Extra info.                                                     |
+| `disabled?`    | `boolean` | `false` | Whether disabled.                                               |

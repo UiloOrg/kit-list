@@ -1,26 +1,57 @@
 <script lang="ts">
-/** 列表项。 */
+/**
+ * 列表项。
+ * @en List item.
+ */
 export interface ListItem {
-  /** 唯一键。 */
+  /**
+   * 唯一键。
+   * @en Unique key.
+   */
   key: string;
-  /** 主标题；未传时回退 label。 */
+  /**
+   * 主标题；未传时回退 label。
+   * @en Primary title; falls back to `label`.
+   */
   title?: string;
-  /** 主文本（兼容旧用法）。 */
+  /**
+   * 主文本（兼容旧用法）。
+   * @en Primary text (legacy).
+   */
   label?: string;
-  /** 右侧值。 */
+  /**
+   * 右侧值。
+   * @en Right-side value.
+   */
   value?: string;
-  /** 左侧图标文本。 */
+  /**
+   * 左侧图标文本。
+   * @en Left icon text.
+   */
   icon?: string;
-  /** 是否显示右侧箭头。 */
+  /**
+   * 是否显示右侧箭头。
+   * @en Whether to show the right arrow.
+   */
   arrow?: boolean;
-  /** 链接地址；提供时整项可键盘激活。 */
+  /**
+   * 链接地址；提供时整项可键盘激活。
+   * @en Link URL; the whole item is keyboard-activatable when provided.
+   */
   href?: string;
-  /** 说明文本。 */
+  /**
+   * 说明文本。
+   * @en Description text.
+   */
   description?: string;
-  /** 附加信息。 */
+  /**
+   * 附加信息。
+   * @en Extra info.
+   */
   extra?: string;
   /**
    * 是否禁用。
+   * @en Whether disabled.
    * @default false
    */
   disabled?: boolean;
@@ -28,7 +59,10 @@ export interface ListItem {
 
 /** 列表属性。 */
 export interface Props {
-  /** 列表项。 */
+  /**
+   * 列表项。
+   * @en List item.
+   */
   items?: ListItem[];
   /**
    * 是否显示分隔线。
