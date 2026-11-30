@@ -1,10 +1,25 @@
 {
   "meta.title": "List",
-  "meta.description": "Vertically arranged content list.",
+  "meta.description": "Vertical content list with descriptions, icons, values, active item, keyboard support, loading skeletons, empty state and header/footer slots.",
   "props.items": "List items.",
   "props.bordered": "Whether to show dividers.",
+  "props.split": "Whether to show dividers; works together with bordered.",
   "props.size": "Size.",
-  "events.select": "Emitted when an item is clicked.",
+  "props.activeKey": "Active item key; controlled when provided.",
+  "props.defaultActiveKey": "Default active item key.",
+  "props.loading": "Whether the list is loading.",
+  "props.loadingRows": "Number of skeleton rows while loading.",
+  "props.emptyText": "Empty text; defaults to the current locale text.",
+  "events.select": "Emitted when an item is activated.",
+  "events.click": "Emitted when an item is clicked.",
+  "events.update:activeKey": "Active item changed.",
+  "events.active-change": "Active item changed.",
   "slots.item": "Custom item rendering.",
-  "examples.BasicDemo": "Basic usage"
+  "slots.header": "List header.",
+  "slots.footer": "List footer.",
+  "slots.empty": "Custom empty state.",
+  "examples.BasicDemo": "Basic usage",
+  "examples.ActiveDemo": "Active item",
+  "examples.HeaderFooterDemo": "Header and footer",
+  "examples.StatesDemo": "Loading and empty states"
 }
