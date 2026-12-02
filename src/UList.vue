@@ -297,7 +297,7 @@ const skeletonRowCount = computed(() => Math.max(1, Math.floor(props.loadingRows
 }
 
 .u-list__item.is-active .u-list__label {
-  color: var(--uilo-color-action-primary);
+  color: var(--uilo-color-action-subtle-fg);
   font-weight: var(--uilo-font-weight-medium);
 }
 
