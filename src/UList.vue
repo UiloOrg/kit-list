@@ -141,10 +141,10 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
-import { useComponentSize, useUiloLocale } from '@uilo/kit-config';
+import { useComponentSize, useUiloLocale, useComponentProps } from '@uilo/kit-config';
 import { computed, ref, useSlots, watch } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   items: () => [],
   bordered: true,
   split: true,
@@ -154,7 +154,8 @@ const props = withDefaults(defineProps<Props>(), {
   emptyText: '',
 });
 const emit = defineEmits<Emits>();
-const size = useComponentSize(props, ['sm', 'md', 'lg']);
+const props = useComponentProps('UList', rawProps);
+const resolvedSize = useComponentSize(props, ['sm', 'md', 'lg'], 'UList');
 const { locale } = useUiloLocale();
 const slots = useSlots();
 defineSlots<Slots>();
@@ -166,12 +167,12 @@ watch(
     if (value !== undefined) innerActiveKey.value = value;
   },
 );
-const activeKey = computed(() => props.activeKey ?? innerActiveKey.value);
+const resolvedActiveKey = computed(() => props.activeKey ?? innerActiveKey.value);
 
 const select = (item: ListItem, event?: MouseEvent): void => {
   if (item.disabled) return;
   if (event) emit('click', item, event);
-  if (activeKey.value !== item.key) {
+  if (resolvedActiveKey.value !== item.key) {
     if (props.activeKey === undefined) innerActiveKey.value = item.key;
     emit('update:activeKey', item.key);
     emit('active-change', item.key);
@@ -194,7 +195,7 @@ const skeletonRowCount = computed(() => Math.max(1, Math.floor(props.loadingRows
   <ul
     class="u-list"
     :class="[
-      `u-list--${size}`,
+      `u-list--${resolvedSize}`,
       { 'is-bordered': bordered, 'is-split': split, 'is-loading': loading },
     ]"
     v-bind="loading ? { 'aria-busy': 'true' } : {}"
@@ -227,12 +228,12 @@ const skeletonRowCount = computed(() => Math.max(1, Math.floor(props.loadingRows
         class="u-list__item"
         :class="{
           'is-disabled': item.disabled,
-          'is-active': activeKey === item.key,
+          'is-active': resolvedActiveKey === item.key,
           'is-clickable': !item.href,
         }"
         :tabindex="item.disabled || item.href ? undefined : 0"
         :aria-disabled="item.disabled ? 'true' : undefined"
-        :aria-current="activeKey === item.key ? 'true' : undefined"
+        :aria-current="resolvedActiveKey === item.key ? 'true' : undefined"
         @click="select(item, $event)"
         @keydown="onKeydown(item, $event)"
       >

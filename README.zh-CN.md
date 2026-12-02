@@ -228,15 +228,15 @@ const items = [
 
 | 属性                | 类型                   | 默认值  | 说明                                   |
 | ------------------- | ---------------------- | ------- | -------------------------------------- |
-| `items?`            | `ListItem[]`           | `—`     | 列表项。                               |
+| `items?`            | `ListItem[]`           | `[]`    | 列表项。                               |
 | `bordered?`         | `boolean`              | `true`  | 是否显示分隔线。                       |
 | `split?`            | `boolean`              | `true`  | 是否显示分隔线；与 bordered 同时生效。 |
 | `size?`             | `'sm' \| 'md' \| 'lg'` | `'md'`  | 尺寸。                                 |
 | `activeKey?`        | `string`               | `—`     | 当前激活项 key；传入时受控。           |
-| `defaultActiveKey?` | `string`               | `—`     | 默认激活项 key。                       |
+| `defaultActiveKey?` | `string`               | `''`    | 默认激活项 key。                       |
 | `loading?`          | `boolean`              | `false` | 加载中。                               |
 | `loadingRows?`      | `number`               | `3`     | 加载骨架行数。                         |
-| `emptyText?`        | `string`               | `—`     | 空数据文案。                           |
+| `emptyText?`        | `string`               | `''`    | 空数据文案。                           |
 
 ### 事件
 

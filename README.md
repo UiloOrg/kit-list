@@ -246,15 +246,15 @@ const items = [
 
 | Prop                | Type                   | Default | Description                                             |
 | ------------------- | ---------------------- | ------- | ------------------------------------------------------- |
-| `items?`            | `ListItem[]`           | `—`     | List items.                                             |
+| `items?`            | `ListItem[]`           | `[]`    | List items.                                             |
 | `bordered?`         | `boolean`              | `true`  | Whether to show dividers.                               |
 | `split?`            | `boolean`              | `true`  | Whether to show dividers; works together with bordered. |
 | `size?`             | `'sm' \| 'md' \| 'lg'` | `'md'`  | Size.                                                   |
 | `activeKey?`        | `string`               | `—`     | Active item key; controlled when provided.              |
-| `defaultActiveKey?` | `string`               | `—`     | Default active item key.                                |
+| `defaultActiveKey?` | `string`               | `''`    | Default active item key.                                |
 | `loading?`          | `boolean`              | `false` | Whether the list is loading.                            |
 | `loadingRows?`      | `number`               | `3`     | Number of skeleton rows while loading.                  |
-| `emptyText?`        | `string`               | `—`     | Empty text; defaults to the current locale text.        |
+| `emptyText?`        | `string`               | `''`    | Empty text; defaults to the current locale text.        |
 
 ### Events
 

@@ -1,3 +1,5 @@
+import './components-default';
+
 export { default as UList } from './UList.vue';
 export type {
   Props as ListProps,
