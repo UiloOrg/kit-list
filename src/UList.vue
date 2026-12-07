@@ -302,7 +302,7 @@ const skeletonRowCount = computed(() => Math.max(1, Math.floor(props.loadingRows
 }
 
 .u-list__item:focus-visible {
-  outline: var(--uilo-focus-ring-width) solid var(--uilo-color-action-primary);
+  outline: var(--uilo-focus-ring-width) solid var(--uilo-color-focus-ring);
   outline-offset: calc(-1 * var(--uilo-focus-ring-offset));
 }
 
