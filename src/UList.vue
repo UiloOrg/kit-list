@@ -285,7 +285,7 @@ const skeletonRowCount = computed(() => Math.max(1, Math.floor(props.loadingRows
 }
 
 :where(.u-list.is-bordered.is-split) .u-list__item + .u-list__item {
-  border-top: 1px solid var(--uilo-color-border-default);
+  border-top: var(--uilo-border-width-hairline) solid var(--uilo-color-border-default);
 }
 
 .u-list__item:hover:where(:not(.is-disabled)) {
@@ -302,8 +302,8 @@ const skeletonRowCount = computed(() => Math.max(1, Math.floor(props.loadingRows
 }
 
 .u-list__item:focus-visible {
-  outline: 2px solid var(--uilo-color-action-primary);
-  outline-offset: -2px;
+  outline: var(--uilo-focus-ring-width) solid var(--uilo-color-action-primary);
+  outline-offset: calc(-1 * var(--uilo-focus-ring-offset));
 }
 
 .u-list__item.is-disabled {
@@ -363,11 +363,11 @@ const skeletonRowCount = computed(() => Math.max(1, Math.floor(props.loadingRows
 }
 
 .u-list__header {
-  border-bottom: 1px solid var(--uilo-color-border-subtle);
+  border-bottom: var(--uilo-border-width-hairline) solid var(--uilo-color-border-subtle);
 }
 
 .u-list__footer {
-  border-top: 1px solid var(--uilo-color-border-subtle);
+  border-top: var(--uilo-border-width-hairline) solid var(--uilo-color-border-subtle);
 }
 
 .u-list__empty {
@@ -378,8 +378,8 @@ const skeletonRowCount = computed(() => Math.max(1, Math.floor(props.loadingRows
 
 .u-list__status {
   position: absolute;
-  width: 1px;
-  height: 1px;
+  width: var(--uilo-size-1);
+  height: var(--uilo-size-1);
   overflow: hidden;
   clip-path: inset(50%);
 }
@@ -389,8 +389,8 @@ const skeletonRowCount = computed(() => Math.max(1, Math.floor(props.loadingRows
 }
 
 .u-list__skeleton-icon {
-  width: 20px;
-  height: 20px;
+  width: var(--uilo-size-20);
+  height: var(--uilo-size-20);
   flex-shrink: 0;
   background: var(--uilo-color-bg-subtle);
   border-radius: var(--uilo-radius-full);
@@ -399,7 +399,7 @@ const skeletonRowCount = computed(() => Math.max(1, Math.floor(props.loadingRows
 
 .u-list__skeleton-bar {
   width: 70%;
-  height: 12px;
+  height: var(--uilo-size-12);
   background: var(--uilo-color-bg-subtle);
   border-radius: var(--uilo-radius-sm);
   animation: u-list-pulse 1.4s ease-in-out infinite;
