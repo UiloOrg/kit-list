@@ -279,6 +279,7 @@ const skeletonRowCount = computed(() => Math.max(1, Math.floor(props.loadingRows
   display: flex;
   gap: var(--uilo-space-2);
   align-items: center;
+  min-height: max(var(--uilo-row-height-compact), var(--uilo-control-height-touch-min));
   padding: var(--uilo-space-3);
   color: var(--uilo-color-text-primary);
   cursor: pointer;
@@ -288,8 +289,10 @@ const skeletonRowCount = computed(() => Math.max(1, Math.floor(props.loadingRows
   border-top: var(--uilo-border-width-hairline) solid var(--uilo-color-border-default);
 }
 
-.u-list__item:hover:where(:not(.is-disabled)) {
-  background: var(--uilo-color-bg-subtle);
+@media (hover: hover) and (pointer: fine) {
+  .u-list__item:hover:where(:not(.is-disabled)) {
+    background: var(--uilo-color-bg-subtle);
+  }
 }
 
 .u-list__item.is-active {
@@ -299,11 +302,6 @@ const skeletonRowCount = computed(() => Math.max(1, Math.floor(props.loadingRows
 .u-list__item.is-active .u-list__label {
   color: var(--uilo-color-action-subtle-fg);
   font-weight: var(--uilo-font-weight-medium);
-}
-
-.u-list__item:focus-visible {
-  outline: var(--uilo-focus-ring-width) solid var(--uilo-color-focus-ring);
-  outline-offset: calc(-1 * var(--uilo-focus-ring-offset));
 }
 
 .u-list__item.is-disabled {
