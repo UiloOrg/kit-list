@@ -13,7 +13,7 @@
 
 纵向排列的内容列表，支持描述、图标、值、激活项、键盘操作、加载骨架、空状态与头尾插槽。
 
-- 分类：数据展示
+- 分类：数据
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-list](https://github.com/UiloOrg/kit-list)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/list](https://uiloorg.github.io/kit/zh-CN/components/list)
