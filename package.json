@@ -84,21 +84,5 @@
   },
   "publishConfig": {
     "access": "restricted"
-  },
-  "uilo": {
-    "name": "UList",
-    "since": "0.1.0",
-    "examplesOrder": [
-      "BasicDemo",
-      "ActiveDemo",
-      "HeaderFooterDemo",
-      "StatesDemo"
-    ],
-    "readmeBanner": {
-      "light": "./assets/uilo-kit-lockup.svg",
-      "dark": "./assets/uilo-kit-lockup-dark.svg",
-      "alt": "Uilo Kit",
-      "width": 168
-    }
   }
 }
