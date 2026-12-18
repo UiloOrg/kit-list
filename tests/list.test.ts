@@ -79,6 +79,25 @@ describe('UList', () => {
     expect(controlled.findAll('.u-list__item')[1]!.classes()).not.toContain('is-active');
   });
 
+  it('受控 activeKey 变化时更新激活项', async () => {
+    const wrapper = mount(UList, {
+      props: {
+        items: [
+          { key: 'a', label: 'A' },
+          { key: 'b', label: 'B' },
+        ],
+        activeKey: 'a',
+      },
+    });
+    await wrapper.setProps({ activeKey: 'b' });
+    const items = wrapper.findAll('.u-list__item');
+    expect(items[0]!.classes()).not.toContain('is-active');
+    expect(items[1]!.classes()).toContain('is-active');
+
+    await wrapper.setProps({ activeKey: undefined });
+    expect(wrapper.findAll('.u-list__item')[1]!.classes()).toContain('is-active');
+  });
+
   it('键盘 Enter/Space 激活可用项，禁用项不响应', async () => {
     const wrapper = mount(UList, { props: { items } });
     await wrapper.findAll('.u-list__item')[0]!.trigger('keydown', { key: 'Enter' });
