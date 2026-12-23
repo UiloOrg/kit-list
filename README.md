@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-list/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit TSDoc in the component `<script>` block, copy in `src/i18n/*.json`, or `uilo` in `package.json`, then run `pnpm docs:gen`.
-
 Vertical content list with descriptions, icons, values, active item, keyboard support, loading skeletons, empty state and header/footer slots.
 
 - Category: Data

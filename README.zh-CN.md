@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-list/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 纵向排列的内容列表，支持描述、图标、值、激活项、键盘操作、加载骨架、空状态与头尾插槽。
 
 - 分类：数据
