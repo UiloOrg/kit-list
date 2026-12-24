@@ -12,7 +12,6 @@ English | [简体中文](https://github.com/UiloOrg/kit-list/blob/main/README.zh
 Vertical content list with descriptions, icons, values, active item, keyboard support, loading skeletons, empty state and header/footer slots.
 
 - Category: Data
-- Since: 0.1.0
 - Repository: [UiloOrg/kit-list](https://github.com/UiloOrg/kit-list)
 - Documentation: [uiloorg.github.io/kit/components/list](https://uiloorg.github.io/kit/components/list)
 
