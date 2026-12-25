@@ -2,8 +2,8 @@
 import { UList } from '@uilo/kit-list';
 
 const items = [
-  { key: 'a', label: '第一项', description: '说明文字' },
-  { key: 'b', label: '第二项' },
+  { key: 'a', label: 'First item', description: 'Description text' },
+  { key: 'b', label: 'Second item' },
 ];
 </script>
 

@@ -6,7 +6,7 @@ const items: ListItem[] = [
     key: 'create',
     title: 'Create app',
     description: 'Start from a template or blank project',
-    icon: '＋',
+    icon: '+',
     arrow: true,
   },
   {
@@ -20,7 +20,7 @@ const items: ListItem[] = [
     key: 'docs',
     title: 'Read the docs',
     description: 'Learn the integration and release flow',
-    icon: '＃',
+    icon: '#',
     arrow: true,
   },
 ];
