@@ -1,4 +1,6 @@
-## 0.2.0 (2026-12-09)
+## [1.0.1](https://github.com/UiloOrg/kit-list/compare/v1.0.0...v1.0.1) (2026-12-28)
+
+## [1.0.0](https://github.com/UiloOrg/kit-list/compare/800678318bdff52a49bab07fe9cb44f36b4c71df...v1.0.0) (2026-12-25)
 
 ### Features
 
@@ -6,7 +8,9 @@
 * **data:** 完善 list 组件实现、示例与文档 ([36d5f30](https://github.com/UiloOrg/kit-list/commit/36d5f30fed24346da43f4ec932c7548f814020f0))
 * List 扩展标题/值/图标/箭头与插槽事件 ([696e77e](https://github.com/UiloOrg/kit-list/commit/696e77e35a66279320cc6abc790f30beda340af5))
 * **list:** 完善激活项、键盘、加载与空状态 ([6cdf6a2](https://github.com/UiloOrg/kit-list/commit/6cdf6a2079f623ac58ea31efd7a00f05589a7d64))
+* 接入 conventional-changelog 双语更新日志 ([62d04f2](https://github.com/UiloOrg/kit-list/commit/62d04f2e9b9b387b7c465f9c3bcbc382d1cc8017))
 * 独立 list 组件仓 ([8006783](https://github.com/UiloOrg/kit-list/commit/800678318bdff52a49bab07fe9cb44f36b4c71df))
+* 适配响应式单位、移动端交互与品牌资源 ([6f8ef17](https://github.com/UiloOrg/kit-list/commit/6f8ef176f9c4cc83447a591a8d5c7ccc95ece923))
 
 ### Bug Fixes
 
